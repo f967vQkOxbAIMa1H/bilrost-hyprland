@@ -1,6 +1,6 @@
-# Bilröst PC build
+# Xi: PC build
 
-The parts list and build notes for the PC that runs Bilröst - hyprland. It is a Linux-first workstation for software, AI and homelab work that also games. AMD hardware on purpose: open-source Mesa drivers on Arch, no proprietary GPU driver.
+The parts list and build notes for Xi, the PC that runs Bilröst - hyprland. It is a Linux-first workstation for software, AI and homelab work that also games. AMD hardware on purpose: open-source Mesa drivers on Arch, no proprietary GPU driver.
 
 An install guide will be published after build day. This page covers the hardware only.
 
